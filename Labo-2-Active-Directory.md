@@ -22,3 +22,5 @@ pour se connecter : root / MartinGaetan!
 
 ## 2. Modifier hostname et iqn
 
+
+## Manque le fichier de conf openvpn pour accéder a distance à l'ESXi
